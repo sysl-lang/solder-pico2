@@ -12,8 +12,8 @@ package {
 // `Reader` and a `Writer`. `sh.sysl.solder` supplies the language *and* `session`, the read-run-print
 // loop -- which is the whole reason this file is thirty lines rather than fifty.
 dependencies {
-  pico2  { git = "github.com/sysl-lang/pico2",  version = "0.0.10" }
-  solder { git = "github.com/sysl-lang/solder", version = "0.4.3" }
+  pico2  { git = "github.com/sysl-lang/pico2",  version = "0.0.11" }
+  solder { git = "github.com/sysl-lang/solder", version = "0.4.4" }
 }
 
 // The heap is the language's, not this program's. The dictionary grows as words are defined and a
